@@ -173,6 +173,7 @@
 - Entertaining Mathematical Puzzles by Martin Gardner
 - Mathematical Puzzles: A Connoisseur’s Collection by Peter Winkler
 - A Practical Guide To Quantitative Finance Interviews by Xinfeng Zhou
+- Cracking the Finance Quant Interview: Hedge Fund Edition by Jean Peyre
 
 
 ## 📖Most Important Books for Quant Developers and Software Engineers
