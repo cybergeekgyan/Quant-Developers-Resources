@@ -151,6 +151,7 @@
 - https://qfeuniversity.com/topics/
 - https://github.com/cbailes/awesome-deep-trading
 - https://fxmacrodata.com - API and MCP server for macroeconomic and FX data (policy rates, inflation, GDP, labor, release calendar, COT, commodities, forex).
+- https://www.mcpstamp.com/free-servers/sec-edgar-filings-10k-8k-mcp/ - Free zero-auth MCP server for querying SEC EDGAR 10-K, 10-Q, and 8-K filings and company facts.
 
 ## 📚 Top Books for Acing a Quantitative Analyst Interview
 
