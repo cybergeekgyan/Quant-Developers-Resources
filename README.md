@@ -151,6 +151,7 @@
 - https://qfeuniversity.com/topics/
 - https://github.com/cbailes/awesome-deep-trading
 - https://fxmacrodata.com - API and MCP server for macroeconomic and FX data (policy rates, inflation, GDP, labor, release calendar, COT, commodities, forex).
+- https://finhot.wangdada8208.xyz/en - API and MCP server for bilingual China/global finance news, market hot topics, clustered stories, and daily/weekly briefs.
 
 ## 📚 Top Books for Acing a Quantitative Analyst Interview
 
