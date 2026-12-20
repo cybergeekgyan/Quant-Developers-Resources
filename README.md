@@ -151,6 +151,7 @@
 - https://qfeuniversity.com/topics/
 - https://github.com/cbailes/awesome-deep-trading
 - https://fxmacrodata.com - API and MCP server for macroeconomic and FX data (policy rates, inflation, GDP, labor, release calendar, COT, commodities, forex).
+- https://www.bitpont.com/developers/markets/ - Bitpont market data API with a GMX example for checking market and chart timestamps before combining observations.
 
 ## 📚 Top Books for Acing a Quantitative Analyst Interview
 
