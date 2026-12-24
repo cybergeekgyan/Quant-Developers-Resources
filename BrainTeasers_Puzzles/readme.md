@@ -7,6 +7,7 @@
 - https://www.geeksforgeeks.org/top-100-puzzles-asked-in-interviews/
 - http://www.tradertest.org/
 - https://arithmetic.zetamac.com
+- https://z-ax.com/mathgames/
 - https://www.janestreet.com/puzzles/archive/index.html
 - https://www.interviewquery.com/p/quant-interview-questions
 - https://openquant.co/math-game
